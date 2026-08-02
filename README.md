@@ -1,111 +1,156 @@
-<h1 align="center">Hi, I'm Muskan Singh 👋</h1>
+<div align="center">
 
-<h3 align="center">Full Stack Developer | Building AI-integrated, real-time web applications</h3>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E9EF7,100:8E75B2&height=220&section=header&text=Muskan%20Singh&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20AI%20Agents%20%26%20Real-Time%20Systems&descAlignY=55&descSize=20" width="100%"/>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;Next.js+%7C+TypeScript+%7C+Node.js;Python+%7C+Flask+%7C+PostgreSQL;Building+AI+Agents+%E2%80%94+Groq+%2F+Gemini+Pro" alt="Typing SVG" />
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=8E75B2&center=true&vCenter=true&width=650&lines=Building+AI+Agents+with+Groq+%26+Gemini+Pro;Next.js+%7C+TypeScript+%7C+Node.js+%7C+Python;Real-Time+Systems+%7C+WebSockets+%7C+Flask;Turning+ideas+into+production-grade+apps" alt="Typing SVG" />
 
-<p align="center">
-  <a href="https://muskan-portfolio.vercel.app" target="_blank"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-  <a href="https://linkedin.com/in/muskan-singh" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:muskannsiingh@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
+<br/>
 
----
+<a href="https://muskan-portfolio.vercel.app" target="_blank">
+  <img src="https://img.shields.io/badge/Portfolio-2E9EF7?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
+<a href="https://linkedin.com/in/muskan-singh" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="mailto:muskannsiingh@gmail.com">
+  <img src="https://img.shields.io/badge/Email-8E75B2?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="https://github.com/007muskan" target="_blank">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-### 🚀 About Me
+<img src="https://komarev.com/ghpvc/?username=007muskan&style=for-the-badge&color=8E75B2&label=PROFILE+VIEWS" />
 
-- 💻 Software Developer at **SmaartBotics Solutions**, building AI conversational systems (voice + chat) with Python/Flask
-- 🎓 B.Tech in Computer Science, Govind Ballabh Pant Institute of Engineering and Technology (2022–2026)
-- 🧠 I like building things that combine **real-time systems** with **LLM-powered features and AI agents**
-- 🏆 2nd Place — State Level Hackathon (AI Chatbot Category), 200+ teams
-- 📈 350+ DSA problems solved across LeetCode and other platforms
-- 🌱 Currently exploring: system design, scalable backend architecture
+</div>
 
----
+<br/>
 
-### 🛠️ Tech Stack
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2E9EF7,100:8E75B2&height=3&width=100%" width="100%"/>
+
+## 🚀&nbsp; About Me
+
+<img align="right" width="320" src="https://user-images.githubusercontent.com/74038190/213844263-a8897a51-32f4-4b3b-b5c2-e1528b89f6f3.gif">
+
+```yaml
+role: Software Developer @ SmaartBotics Solutions
+focus: AI conversational systems, real-time apps, scalable backends
+education: B.Tech CSE, GBPIET (2022 – 2026)
+currently_building: LLM-powered products & AI agent workflows
+currently_exploring: System Design, Distributed Systems
+fun_fact: Solved 350+ DSA problems | 🏆 2nd place, State Hackathon (AI Chatbot)
+```
+
+&nbsp;
+
+<br clear="right"/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2E9EF7,100:8E75B2&height=3&width=100%" width="100%"/>
+
+## 🛠️&nbsp; Tech Stack
+
+<div align="center">
 
 **Languages & Frontend**
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+<img src="https://skillicons.dev/icons?i=js,ts,java,react,nextjs,html,css,tailwind&theme=light" />
 
 **Backend & Databases**
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+<img src="https://skillicons.dev/icons?i=nodejs,express,python,flask,postgres,mongodb,mysql&theme=light" />
 
-**Cloud & Tools**
+**AI / Agents**
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+<img src="https://skillicons.dev/icons?i=openai&theme=light" />&nbsp;
+<img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logoColor=white" />&nbsp;
+<img src="https://img.shields.io/badge/Gemini_Pro-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />&nbsp;
+<img src="https://img.shields.io/badge/AI_Agents-FF6F00?style=for-the-badge&logo=robotframework&logoColor=white" />
 
-**AI / LLM**
+**Cloud, Tools & Infra**
 
-![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white)
-![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square&logo=data:image/svg+xml;base64,&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini_Pro-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-![AI Agents](https://img.shields.io/badge/AI_Agents-FF6F00?style=flat-square&logo=robotframework&logoColor=white)
+<img src="https://skillicons.dev/icons?i=docker,gcp,aws,vercel,firebase,git,githubactions&theme=light" />
 
----
+</div>
 
-### 🌟 Featured Projects
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2E9EF7,100:8E75B2&height=3&width=100%" width="100%"/>
+
+## 🌟&nbsp; Featured Projects
+
+<div align="center">
 
 <table>
-  <tr>
-    <td width="50%">
-      <h4>💬 Zuno Chat App</h4>
-      <p>Real-time 1-to-1 and group messaging platform built with WebSockets. Optimized APIs cut latency by 30%, with JWT-based authentication.</p>
-      <a href="#"><img src="https://img.shields.io/badge/Live_Demo-2E9EF7?style=flat-square" /></a>
-      <a href="#"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" /></a>
-    </td>
-    <td width="50%">
-      <h4>🎯 Career Analyzer & Assessment Engine</h4>
-      <p>Resume analyzer parsing job descriptions via Groq LLaMA 3.3-70B. PostgreSQL + Prisma schema for resume-job matching, OAuth for 50+ users, deployed on Vercel.</p>
-      <a href="#"><img src="https://img.shields.io/badge/Live_Demo-2E9EF7?style=flat-square" /></a>
-      <a href="#"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" colspan="2">
-      <h4>🔌 MITM API Proxy Platform</h4>
-      <p>Developer-focused proxy (React, Node.js, Express) for monitoring and mocking 30+ API endpoints, with real-time traffic streaming via Socket.IO and Supabase for instant logging, replay, and custom latency/error simulation.</p>
-      <a href="#"><img src="https://img.shields.io/badge/Live_Demo-2E9EF7?style=flat-square" /></a>
-      <a href="#"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" /></a>
-    </td>
-  </tr>
+<tr>
+<td width="50%" valign="top">
+
+### 💬 Zuno Chat App
+Real-time 1-to-1 and group messaging platform
+
+- WebSockets for live communication
+- JWT-based authentication
+- Optimized APIs — **30% latency reduction**
+
+`WebSockets` `Node.js` `JWT`
+
+[![Demo](https://img.shields.io/badge/Live_Demo-2E9EF7?style=flat-square&logo=vercel&logoColor=white)](#) [![Code](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white)](#)
+
+</td>
+<td width="50%" valign="top">
+
+### 🎯 Career Analyzer & Assessment Engine
+AI-powered resume analyzer & career recommender
+
+- Parses job descriptions via **Groq LLaMA 3.3-70B**
+- PostgreSQL + Prisma schema for resume-job matching
+- OAuth login, **50+ test users**, deployed on Vercel
+
+`Groq` `Gemini Pro` `Prisma` `PostgreSQL`
+
+[![Demo](https://img.shields.io/badge/Live_Demo-2E9EF7?style=flat-square&logo=vercel&logoColor=white)](#) [![Code](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white)](#)
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 🔌 MITM API Proxy Platform
+Developer-focused proxy for monitoring & mocking 30+ API endpoints
+
+- Request/response mocking powered by **Gemini / Llama 3**
+- Real-time traffic streaming via **Socket.IO + Supabase**
+- Custom latency & error simulation for API debugging
+
+`React` `Node.js` `Express` `Socket.IO` `Supabase`
+
+[![Demo](https://img.shields.io/badge/Live_Demo-2E9EF7?style=flat-square&logo=vercel&logoColor=white)](#) [![Code](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white)](#)
+
+</td>
+</tr>
 </table>
 
----
+</div>
 
-### 📊 GitHub Stats
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2E9EF7,100:8E75B2&height=3&width=100%" width="100%"/>
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=007muskan&show_icons=true&theme=default&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=007muskan&layout=compact&hide_border=true" />
-</p>
+## 📊&nbsp; GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=007muskan&hide_border=true" alt="streak stats"/>
-</p>
+<div align="center">
 
----
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=007muskan&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=007muskan&layout=compact&theme=tokyonight&hide_border=true&bg_color=00000000" />
 
-<p align="center">
-  <i>📫 Let's connect — always open to full-stack, backend, and AI-integration opportunities.</i>
-</p>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=007muskan&theme=tokyonight&hide_border=true&background=00000000" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=007muskan&theme=tokyo-night&hide_border=true&bg_color=00000000" width="95%"/>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2E9EF7,100:8E75B2&height=3&width=100%" width="100%"/>
+
+<div align="center">
+
+### 📫&nbsp; Let's Connect
+
+Open to **Full Stack**, **Backend**, and **AI Agent / LLM Integration** roles.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8E75B2,100:2E9EF7&height=100&section=footer" width="100%"/>
+
+</div>
